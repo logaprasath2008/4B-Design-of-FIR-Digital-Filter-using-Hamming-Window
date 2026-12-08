@@ -59,11 +59,11 @@ title('Frequency Response of FIR LPF using Hamming Window');
 ```
 # MANUAL CALCULATION:
 
-<img width="968" height="1600" alt="image" src="https://github.com/user-attachments/assets/aae19230-08ac-416e-b97c-ab1393de8288" />
+<img width="997" height="1599" alt="image" src="https://github.com/user-attachments/assets/bfd3e31f-798a-42ce-902a-1ab09af7abf4" />
 
-<img width="955" height="1599" alt="image" src="https://github.com/user-attachments/assets/f92abfdd-1788-4ca3-bdd7-ef1b523e5e38" />
+<img width="1024" height="1600" alt="image" src="https://github.com/user-attachments/assets/de8301bb-347c-45a7-a777-a28de428855b" />
 
-<img width="943" height="1600" alt="image" src="https://github.com/user-attachments/assets/8904faf0-0223-45e0-945d-ad3543cec8b8" />
+<img width="1299" height="1600" alt="image" src="https://github.com/user-attachments/assets/0de34109-3129-4bec-a481-ad618ecf21a2" />
 
 # OUTPUT: 
 
