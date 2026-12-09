@@ -67,7 +67,8 @@ title('Frequency Response of FIR LPF using Hamming Window');
 
 # OUTPUT: 
 
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/7add32e8-1937-4339-8e5c-0c164977533b" />
+<img width="1252" height="1060" alt="image" src="https://github.com/user-attachments/assets/ab55e18d-eef4-4c82-80c0-b3ccb56b1cde" />
+
 
 
 # RESULT: 
